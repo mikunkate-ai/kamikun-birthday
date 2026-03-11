@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy 20th Birthday, Kamikun 🎂</title>
+    <meta name="description"
+        content="A special birthday website celebrating Kamikun's 20th birthday, with love from Olamikun." />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- canvas-confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Birthday Ribbon -->
+    <div id="bday-ribbon">🎂 &nbsp;Happy 20th Birthday, Kamikun! &nbsp;🌙</div>
+
+    <!-- Side Navigation Dots -->
+    <nav class="side-nav" aria-label="Section navigation">
+        <a href="#home" class="side-dot active" data-label="Home"></a>
+        <a href="#who" class="side-dot" data-label="About"></a>
+        <a href="#gallery" class="side-dot" data-label="Gallery"></a>
+        <a href="#letter" class="side-dot" data-label="Letter"></a>
+        <a href="#about" class="side-dot" data-label="20 Things"></a>
+        <a href="#cake" class="side-dot" data-label="Journey"></a>
+    </nav>
+
+    <!-- Intro Splash Screen -->
+    <div id="intro-screen">
+        <div class="intro-envelope">💌</div>
+        <h2 class="intro-title">For <em>Kamikun</em></h2>
+        <p class="intro-sub">Something very special, just for you. • March 13th</p>
+        <p class="intro-hearts">♥ &nbsp; ✦ &nbsp; ♥</p>
+    </div>
+
+    <!-- =========================================================
+       NAVBAR
+  ========================================================= -->
+    <nav id="navbar">
+        <a href="#home" class="nav-logo">🌙 Kamikun</a>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Memories</a></li>
+            <li><a href="#letter">Letter</a></li>
+            <li class="dropdown">
+                <a href="#cake" class="dropbtn">Interactives ▾</a>
+                <ul class="dropdown-content">
+                    <li><a href="#about">20 Things We Love</a></li>
+                    <li><a href="#quotes">Kamikun-isms 💬</a></li>
+                    <li><a href="#cake">Birthday Cake</a></li>
+                    <li><a href="#finance">Bank of Olamikun</a></li>
+                    <li><a href="#lanterns">Floating Lanterns</a></li>
+                    <li><a href="#compliments">Compliment Wheel</a></li>
+                    <li><a href="#stars">Star Constellation</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- =========================================================
+       HERO SECTION
+  ========================================================= -->
+    <section id="home">
+        <canvas id="star-canvas"></canvas>
+
+        <div class="hero-content">
+            <span class="hero-sparkle">✨</span>
+            <h1 class="hero-title">
+                Happy 20th Birthday <br /><span id="kamikun-name">Kamikun</span> 🎂
+            </h1>
+            <div class="hero-tagline-wrap">
+                <p class="hero-subtitle" id="hero-tagline">Happy Birthday, Kamikun: A Celebration of You.</p>
+            </div>
+            <a href="#who" class="scroll-arrow" aria-label="Scroll down">
+                <span>Scroll</span>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT HER — FLIP CARDS
+    ========================================================= -->
+    <section id="who">
+        <div class="chapter-pill reveal">Chapter 1: Her Essence</div>
+        <div class="section-header reveal">
+            <h2>✨ Who She Is</h2>
+            <p>Hover each card to discover what makes her extraordinary.</p>
+        </div>
+
+        <div class="flip-cards-grid">
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-icon">🩺</div>
+                        <h3>Future Doctor</h3>
+                        <p class="flip-hint">hover to read</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>She is dedicating her life to healing people. The patience, determination, and heart she
+                            brings to her studies reminds me every day that she was made for this. Hospitals will be a
+                            much warmer place because of her.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-icon">🎬</div>
+                        <h3>Content Creator</h3>
+                        <p class="flip-hint">hover to read</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Every video, every post, every frame has her personality stamped all over it. She makes the
+                            internet feel personal and warm. We are genuinely lucky she shares her world with us.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-icon">🧙‍♀️</div>
+                        <h3>Potterhead</h3>
+                        <p class="flip-hint">hover to read</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>She would absolutely be Head Girl. The sorting hat would not have even debated it. She brings
+                            the same magic Hogwarts brings to every page, just by walking into a room.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-icon">📺</div>
+                        <h3>Abbott Fan</h3>
+                        <p class="flip-hint">hover to read</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>She has the same gift as Quinta Brunson of finding joy in the everyday. Every room she is in
+                            feels like a season finale worth watching. Pure, unscripted, genuine warmth.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-icon">💰</div>
+                        <h3>Money Mindset</h3>
+                        <p class="flip-hint">hover to read</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Financially switched on, always thinking ahead, and somehow making budgeting look like a
+                            personality trait worth having. She understands the assignment.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="flip-icon">🌙</div>
+                        <h3>Made for Each Other</h3>
+                        <p class="flip-hint">hover to read</p>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Kamikun and Olamikun. We literally rhyme. If that is not the universe confirming something,
+                            nothing is. Here is to every chapter we are yet to write together.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================================================
+         GALLERY SECTION
+    ========================================================= -->
+    <section id="gallery">
+        <div class="chapter-pill reveal">Chapter 2: Captured Moments</div>
+        <div class="section-header reveal">
+            <h2>📸 A Few of My Favourite Moments of You</h2>
+            <p>Every picture a memory. Every memory, a treasure.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <!-- Photo 1 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250302-WA0074.jpg" alt="Kamikun memory 1" loading="lazy" />
+                <div class="gallery-overlay"><span>Always the most beautiful in the room 💙</span></div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250317-WA0021.jpg" alt="Kamikun memory 2" loading="lazy" />
+                <div class="gallery-overlay"><span>Just absolutely stunning ✨</span></div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250406-WA0035.jpg" alt="Kamikun memory 3" loading="lazy" />
+                <div class="gallery-overlay"><span>Effortlessly gorgeous, as always 🌟</span></div>
+            </div>
+
+            <!-- Photo 4 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250426-WA0127.jpg" alt="Kamikun memory 4" loading="lazy" />
+                <div class="gallery-overlay"><span>Pure joy, bottled in a person 🎶</span></div>
+            </div>
+
+            <!-- Photo 5 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250426-WA0166.jpg" alt="Kamikun memory 5" loading="lazy" />
+                <div class="gallery-overlay"><span>My favourite view in the world 🌍</span></div>
+            </div>
+
+            <!-- Photo 6 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250427-WA0031.jpg" alt="Kamikun memory 6" loading="lazy" />
+                <div class="gallery-overlay"><span>Golden hour was made for you ☀️</span></div>
+            </div>
+
+            <!-- Photo 7 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250503-WA0031.jpg" alt="Kamikun memory 7" loading="lazy" />
+                <div class="gallery-overlay"><span>Every moment with you is magic 🪄</span></div>
+            </div>
+
+            <!-- Photo 8 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250706-WA0022.jpg" alt="Kamikun memory 8" loading="lazy" />
+                <div class="gallery-overlay"><span>The world looks better with you in it 💙</span></div>
+            </div>
+
+            <!-- Photo 9 -->
+            <div class="gallery-card">
+                <img src="./IMG-20250711-WA0018.jpg" alt="Kamikun memory 9" loading="lazy" />
+                <div class="gallery-overlay"><span>Can't stop, won't stop smiling at this one 😍</span></div>
+            </div>
+
+            <!-- Photo 10 -->
+            <div class="gallery-card">
+                <img src="./IMG-20251019-WA0025.jpg" alt="Kamikun memory 10" loading="lazy" />
+                <div class="gallery-overlay"><span>You light up every room you walk into ✨</span></div>
+            </div>
+
+            <!-- Photo 11 -->
+            <div class="gallery-card">
+                <img src="./IMG-20251104-WA0088.jpg" alt="Kamikun memory 11" loading="lazy" />
+                <div class="gallery-overlay"><span>Chapter 20 starts right here 🎂</span></div>
+            </div>
+
+            <!-- Photo 12 -->
+            <div class="gallery-card">
+                <img src="./IMG-20251123-WA0049.jpg" alt="Kamikun memory 12" loading="lazy" />
+                <div class="gallery-overlay"><span>As bright as the moon 🌙</span></div>
+            </div>
+
+            <!-- Photo 13 -->
+            <div class="gallery-card">
+                <img src="./IMG-20251123-WA0072.jpg" alt="Kamikun memory 13" loading="lazy" />
+                <div class="gallery-overlay"><span>The most captivating human being 💫</span></div>
+            </div>
+
+            <!-- Photo 14 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260103-WA0026.jpg" alt="Kamikun memory 14" loading="lazy" />
+                <div class="gallery-overlay"><span>Started 2026 with the best view 🥂</span></div>
+            </div>
+
+            <!-- Photo 15 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260103-WA0028.jpg" alt="Kamikun memory 15" loading="lazy" />
+                <div class="gallery-overlay"><span>You make every season feel like spring 🌸</span></div>
+            </div>
+
+            <!-- Photo 16 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260103-WA0030.jpg" alt="Kamikun memory 16" loading="lazy" />
+                <div class="gallery-overlay"><span>Radiant. Brilliant. Completely you 💙</span></div>
+            </div>
+
+            <!-- Photo 17 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260117-WA0024.jpg" alt="Kamikun memory 17" loading="lazy" />
+                <div class="gallery-overlay"><span>The calm before the storm 🌊</span></div>
+            </div>
+
+            <!-- Photo 18 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260118-WA0038.jpg" alt="Kamikun memory 18" loading="lazy" />
+                <div class="gallery-overlay"><span>Gorgeous doesn't even begin to cover it ⭐</span></div>
+            </div>
+
+            <!-- Photo 19 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260118-WA0044.jpg" alt="Kamikun memory 19" loading="lazy" />
+                <div class="gallery-overlay"><span>A story worth telling, forever 📖</span></div>
+            </div>
+
+            <!-- Photo 20 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260118-WA0048.jpg" alt="Kamikun memory 20" loading="lazy" />
+                <div class="gallery-overlay"><span>This one lives rent-free in my heart 💛</span></div>
+            </div>
+
+            <!-- Photo 21 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260124-WA0045.jpg" alt="Kamikun memory 21" loading="lazy" />
+                <div class="gallery-overlay"><span>You are everything good in this world 🌍</span></div>
+            </div>
+
+            <!-- Photo 22 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260125-WA0015.jpg" alt="Kamikun memory 22" loading="lazy" />
+                <div class="gallery-overlay"><span>Being your person is my greatest joy 🫶</span></div>
+            </div>
+
+            <!-- Photo 23 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260215-WA0084.jpg" alt="Kamikun memory 23" loading="lazy" />
+                <div class="gallery-overlay"><span>March made for you 💙✨</span></div>
+            </div>
+
+            <!-- Photo 24 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260215-WA0089.jpg" alt="Kamikun memory 24" loading="lazy" />
+                <div class="gallery-overlay"><span>Pure magic, every single time 🌟</span></div>
+            </div>
+
+            <!-- Photo 25 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260215-WA0097.jpg" alt="Kamikun memory 25" loading="lazy" />
+                <div class="gallery-overlay"><span>You were glowing extra bright this day ☀️</span></div>
+            </div>
+
+            <!-- Photo 26 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260215-WA0106.jpg" alt="Kamikun memory 26" loading="lazy" />
+                <div class="gallery-overlay"><span>I never want to stop looking at you 💙</span></div>
+            </div>
+
+            <!-- Photo 27 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260215-WA0111.jpg" alt="Kamikun memory 27" loading="lazy" />
+                <div class="gallery-overlay"><span>A scene straight out of a romance film 🎬</span></div>
+            </div>
+
+            <!-- Photo 28 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260215-WA0118.jpg" alt="Kamikun memory 28" loading="lazy" />
+                <div class="gallery-overlay"><span>Perfect person 💛</span></div>
+            </div>
+
+            <!-- Photo 29 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260217-WA0054.jpg" alt="Kamikun memory 29" loading="lazy" />
+                <div class="gallery-overlay"><span>Still as breathtaking as day one ✨</span></div>
+            </div>
+
+            <!-- Photo 30 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260217-WA0059.jpg" alt="Kamikun memory 30" loading="lazy" />
+                <div class="gallery-overlay"><span>The definition of effortless beauty 💙</span></div>
+            </div>
+
+            <!-- Photo 31 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260220-WA0069.jpg" alt="Kamikun memory 31" loading="lazy" />
+                <span class="gallery-badge">31 / 32</span>
+                <div class="gallery-overlay"><span>Birthday Gyal! 🎂</span></div>
+            </div>
+
+            <!-- Photo 32 -->
+            <div class="gallery-card">
+                <img src="./IMG-20260220-WA0072.jpg" alt="Kamikun memory 32" loading="lazy" />
+                <span class="gallery-badge">32 / 32</span>
+                <div class="gallery-overlay"><span>Happy birthday, my love. Twenty looks amazing on you 🌹</span></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" role="dialog" aria-modal="true">
+        <button id="lightbox-close" aria-label="Close lightbox">✕</button>
+        <div id="lightbox-img-wrap">
+            <button class="lb-arrow" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+            <img id="lightbox-img" src="" alt="Full size photo" />
+            <button class="lb-arrow" id="lb-next" aria-label="Next photo">&#8250;</button>
+        </div>
+        <p id="lightbox-caption"></p>
+        <p id="lightbox-counter"></p>
+    </div>
+
+    <!-- =========================================================
+       LOVE LETTER SECTION
+  ========================================================= -->
+    <section id="letter">
+        <div class="chapter-pill reveal">Chapter 3: My Heart on Paper</div>
+        <div class="section-header reveal">
+            <h2>💌 A Letter From My Heart</h2>
+            <p>To the moon and back 🌙</p>
+        </div>
+
+        <!-- Envelope trigger -->
+        <div class="envelope-trigger reveal" id="letter-trigger">
+            <div class="envelope-icon-wrap">
+                <div class="env-body">
+                    <div class="env-flap"></div>
+                    <div class="env-heart">♥</div>
+                </div>
+            </div>
+            <p class="env-cta">Click the envelope to open your letter</p>
+            <p class="env-hint">🌙 &nbsp; ✦ &nbsp; 🌙</p>
+        </div>
+
+        <!-- Letter card (hidden until envelope clicked) -->
+        <div class="letter-wrap" id="letter-reveal">
+            <div class="letter-card">
+                <span class="wax-seal">🔵</span>
+                <h3>For My Kamikun, On Your Special Day</h3>
+
+                <div id="letter-body"></div>
+                <span class="typewriter-cursor"></span>
+
+                <div class="letter-sign">
+                    Love,<br>Your biggest (and most obsessed) fan. 🫶🏾
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+       FUN FACTS SECTION
+  ========================================================= -->
+    <section id="about">
+        <div class="chapter-pill reveal">Chapter 4: 20 Things We Love</div>
+        <div class="section-header reveal">
+            <h2>🎉 20 Things I Love About Kamikun</h2>
+            <p>Just twenty. There are so many more where these came from.</p>
+        </div>
+
+        <div class="facts-grid">
+
+            <div class="fact-card reveal">
+                <div class="fact-number">1</div>
+                <div class="fact-text"><span class="fact-emoji">🎭</span>I love the way you pretend to be a
+                    <strong>"hard guy,"</strong> but you’re secretly the softest, most caring person I know. You can’t
+                    even stay mad for five minutes.
+                </div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">2</div>
+                <div class="fact-text"><span class="fact-emoji">😂</span>I love your <strong>laugh</strong>. It’s the
+                    kind of laugh that makes everything else disappear, and I’d do almost anything to hear it.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">3</div>
+                <div class="fact-text"><span class="fact-emoji">📱</span>I love how <strong>expressive</strong> you are,
+                    even when you’re trying not to be. One perfectly timed sticker from you says more than a thousand
+                    words ever could.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">4</div>
+                <div class="fact-text"><span class="fact-emoji">💅</span>I love the way you say <strong>"Says
+                        who?"</strong> with full attitude, knowing full well you're about to prove me right anyway.
+                </div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">5</div>
+                <div class="fact-text"><span class="fact-emoji">✨</span>I love your <strong>smile</strong>. It’s the
+                    most beautiful thing I’ve ever seen, and I hope you’re finally starting to believe it.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">6</div>
+                <div class="fact-text"><span class="fact-emoji">🧠</span>I love how <strong>passionate</strong> you are.
+                    Whether it’s stressing over a neuroanatomy exam, or fighting for
+                    what you believe in, you give it your absolute all.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">7</div>
+                <div class="fact-text"><span class="fact-emoji">🍩</span>I love your <strong>randomness</strong>. One
+                    minute you're reviewing a meal like a food critic, the next you're talking about med-school You keep
+                    me on my toes, and I love it.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">8</div>
+                <div class="fact-text"><span class="fact-emoji">🤝</span>I love how <strong>deeply you care</strong>
+                    about the people in your life. You remember the small things, you worry when I disappear, and you
+                    always, always show up.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">9</div>
+                <div class="fact-text"><span class="fact-emoji">🦋</span>I love your <strong>independence</strong>.
+                    You’re a whole person on your own (funny, smart, and capable) and I just feel incredibly lucky to
+                    get to be a part of your world.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">10</div>
+                <div class="fact-text"><span class="fact-emoji">🗣️</span>I love the way you say <strong>"my
+                        shayla."</strong> It’s the best word in our entire vocabulary.</div>
+            </div>
+
+
+            <div class="fact-card reveal">
+                <div class="fact-number">11</div>
+                <div class="fact-text"><span class="fact-emoji">💎</span>I love your <strong>resilience</strong>. You’ve
+                    been through things that would break most people, but you never let it define you. You just keep
+                    being you.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">12</div>
+                <div class="fact-text"><span class="fact-emoji">🧠</span>I love your <strong>terrible memory</strong>.
+                    It means I get to tell you the same stories over and over again, and you still react like it’s the
+                    first time.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">13</div>
+                <div class="fact-text"><span class="fact-emoji">🤫</span>I love your <strong>"I don't knows."</strong>
+                    Even when you pretend you have no opinion, I know your mind is working a million miles a minute, and
+                    I love trying to figure out what you’re really thinking.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">14</div>
+                <div class="fact-text"><span class="fact-emoji">🍰</span>I love how you get <strong>way too
+                        excited</strong> about the simple things, like a really moist red velvet cake, a new episode of
+                    a
+                    k-drama, or finding the perfect pair of jeans online.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">15</div>
+                <div class="fact-text"><span class="fact-emoji">📑</span>I love your <strong>face when you’re
+                        concentrating</strong>. Whether it’s on a past question, a TikTok edit, or listening to one of
+                    my long voice notes, you get this little frown that is the cutest thing in the world.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">16</div>
+                <div class="fact-text"><span class="fact-emoji">🫂</span>I love your <strong>hugs</strong>. They feel
+                    like home.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">17</div>
+                <div class="fact-text"><span class="fact-emoji">🌶️</span>I love that you’re a <strong>"proud Yoruba
+                        demon"</strong> who can't handle a little bit of pepper in her food. It’s an adorable
+                    contradiction.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">18</div>
+                <div class="fact-text"><span class="fact-emoji">🌙</span>I love the way you say <strong>"Goodnight
+                        cupcake."</strong> It’s the last thing I want to see on my phone every single night.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">19</div>
+                <div class="fact-text"><span class="fact-emoji">🤺</span>I love your <strong>strength</strong>. It takes
+                    a lot to let someone in, to be vulnerable, and you do it with a grace you don't even realize you
+                    have.</div>
+            </div>
+
+            <div class="fact-card reveal">
+                <div class="fact-number">20</div>
+                <div class="fact-text"><span class="fact-emoji">❤️</span><strong>I love you.</strong> Not for any one of
+                    these reasons, but for all of them combined. I love the person you are when you're with me, the
+                    person you are when you're not, and the person you're becoming. I just love you.</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================================================
+         QUOTES SECTION (KAMIKUN-ISMS)
+    ========================================================= -->
+    <section id="quotes">
+        <div class="chapter-pill reveal">Chapter 4.5: Kamikun-isms</div>
+        <div class="section-header reveal">
+            <h2>💬 Things Kamikun Has Actually Said</h2>
+            <p>(That live rent-free in my head)</p>
+        </div>
+
+        <div class="quotes-grid">
+            <div class="quote-card reveal tilt-left">
+                <div class="quote-content">"Denial is a river in Egypt."</div>
+                <div class="quote-context">Said after I said I wasn't obsessed with her.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-right">
+                <div class="quote-content">"I'm just a girl."</div>
+                <div class="quote-context">Her defense for everything. </div>
+            </div>
+
+            <div class="quote-card reveal tilt-left">
+                <div class="quote-content">"Says who?" / "Says you."</div>
+                <div class="quote-context">The official Kamikun debate starter and ender.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-right">
+                <div class="quote-content">"My hard guy will reduce!"</div>
+                <div class="quote-context">Her constant worry, usually right before she says something sweet.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-left">
+                <div class="quote-content">"Who's a big girl with you? I'm just a baby."</div>
+                <div class="quote-context">Said while simultaneously being the most mature person I know.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-right">
+                <div class="quote-content">"I'm not a nerd."</div>
+                <div class="quote-context">Said while watching Monk, reading a medical textbook, and discussing k-drama
+                    plot twists.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-left">
+                <div class="quote-content">"Mtchew."</div>
+                <div class="quote-context">The universal sound of Kamikun's disapproval.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-right">
+                <div class="quote-content">"Oh shut it."</div>
+                <div class="quote-context">Her favorite way to tell me I'm right.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-left">
+                <div class="quote-content">"Wos bye bye."</div>
+                <div class="quote-context">Her signature move when a conversation gets too emotional or she's about to
+                    fall asleep.</div>
+            </div>
+
+            <div class="quote-card reveal tilt-right highlight-quote">
+                <div class="quote-content">"I really really do like you, my shayla."</div>
+                <div class="quote-context">A sentence that made my entire year. ❤️</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         FINANCIAL SECTION
+    ========================================================= -->
+    <section id="finance">
+        <div class="financial-ticker">
+            <div class="ticker-content">
+                <span>LOVE: 📈 UP 1000%</span>
+                <span>HAPPINESS: 📈 UP 2000%</span>
+                <span>FUTURE NET WORTH: 💎 PRICELESS</span>
+                <span>LOVE: 📈 UP 1000%</span>
+                <span>HAPPINESS: 📈 UP 2000%</span>
+                <span>FUTURE NET WORTH: 💎 PRICELESS</span>
+            </div>
+        </div>
+
+        <div class="section-header reveal">
+            <h2>🏦 The Bank of Olamikun</h2>
+            <p>Unlimited withdrawals of love, support, and smiles.</p>
+        </div>
+
+        <div class="finance-grid reveal">
+            <!-- Piggy Bank -->
+            <div class="finance-card piggy-bank-container">
+                <div class="money-mask">🎭</div>
+                <h3>Kamikun's Savings</h3>
+                <div class="piggy-bank" id="piggy-bank" role="button" tabindex="0">🐖</div>
+                <p class="piggy-hint">Tap to deposit love!</p>
+                <div class="net-worth-meter">
+                    <div class="net-worth-fill" id="net-worth-fill"></div>
+                </div>
+                <p class="net-worth-label">Net Worth: <strong id="net-worth-text">$0</strong></p>
+            </div>
+
+            <!-- Bank Card -->
+            <div class="finance-card bank-card-container">
+                <div class="bank-card">
+                    <div class="bank-card-inner">
+                        <div class="bank-card-front">
+                            <div class="card-chip"></div>
+                            <div class="card-logo">Bank of Olamikun</div>
+                            <div class="card-number">**** **** **** 2026</div>
+                            <div class="card-holder">KAMIKUN</div>
+                            <div class="card-expiry">VALID THRU: FOREVER</div>
+                        </div>
+                        <div class="bank-card-back">
+                            <div class="card-strip"></div>
+                            <div class="card-cvv">000</div>
+                            <p class="card-message">Unlimited withdrawals of hugs and kisses. Issued with endless love.
+                                💙</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="piggy-hint">Hover to flip card.</p>
+            </div>
+        </div>
+
+        <div class="floating-bills-wrapper" id="bills-container">
+            <!-- Clickable bills will spawn here -->
+        </div>
+    </section>
+
+    <!-- =========================================================
+         INTERACTIVE CAKE SECTION
+    ========================================================= -->
+    <section id="cake">
+        <div class="chapter-pill reveal">Chapter 5: The Magic Journey</div>
+        <canvas id="moon-canvas"></canvas> <!-- Keeping the moon background -->
+
+        <div class="section-header reveal">
+            <h2>🎂 Make a Wish, Kamikun</h2>
+            <p>20 candles for 20 years. Click a flame before you cut the cake.</p>
+        </div>
+
+        <div class="cake-container reveal">
+            <div class="cake-scene">
+                <div class="cake-plate"></div>
+                <div class="cake" id="birthday-cake">
+                    <div class="cake-layer layer-bottom"></div>
+                    <div class="cake-layer layer-middle"></div>
+                    <div class="cake-layer layer-top"></div>
+                    <div class="cake-slice" id="cake-slice"></div>
+
+                    <div class="candles-wrapper" id="candles-container">
+                        <!-- 20 candles injected via JS -->
+                    </div>
+                </div>
+            </div>
+
+            <button class="slice-btn" id="slice-btn">Make a Wish & Cut the Cake 🔪</button>
+
+            <div id="wish-message" class="cake-message">
+                Happy 20th Birthday! May all your dreams come true! 🌙
+            </div>
+        </div>
+
+        <!-- Candle Popup -->
+        <div class="candle-modal" id="candle-modal">
+            <div class="candle-modal-content">
+                <button class="candle-close" id="candle-close">✕</button>
+                <h4 id="candle-title">Reason #1</h4>
+                <p id="candle-text">...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         FLOATING LANTERNS SECTION
+    ========================================================= -->
+    <section id="lanterns">
+        <div class="stars-bg"></div> <!-- Reusing a stars background -->
+
+        <div class="section-header reveal">
+            <h2>🏮 Wishes for Your 20th</h2>
+            <p>Click a lantern to send a wish up into the night sky.</p>
+            <div class="lantern-counter" id="lantern-counter">Wishes Sent: 0 / 6</div>
+        </div>
+
+        <div class="lanterns-container" id="lanterns-container">
+            <!-- 6 Lanterns injected via JS -->
+            <div class="lantern-ground-glow"></div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         COMPLIMENT WHEEL SECTION
+    ========================================================= -->
+    <section id="compliments">
+        <div class="section-header reveal">
+            <h2>✨ 20 Spins for 20 Years</h2>
+            <p>Because there are too many wonderful things to say about you.</p>
+        </div>
+
+        <div id="compliment-wheel" class="reveal">
+            <div class="wheel-container">
+                <div class="wheel-wrapper">
+                    <div class="wheel-pointer"></div>
+                    <div class="wheel" id="wheel-element"></div>
+                </div>
+
+                <button class="spin-btn" id="spin-btn">Spin for a Compliment ✨</button>
+
+                <div class="wheel-result">
+                    <div id="compliment-display"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         STAR CONSTELLATION SECTION
+    ========================================================= -->
+    <section id="stars">
+        <div class="stars-fixed-bg"></div>
+        <div class="section-header reveal">
+            <h2>✨ Written in the Stars</h2>
+            <p>Connect the stars in sequence to reveal a message for us.</p>
+        </div>
+
+        <div class="constellation-container reveal" id="constellation-area">
+            <!-- SVG Overlay for lines -->
+            <svg id="constellation-svg"></svg>
+
+            <!-- Stars will be injected via JS or placed here -->
+            <div id="constellation-message">KAMIKUN 💙 OLAMIKUN<br><span>Forever</span></div>
+
+            <p class="stars-hint" id="stars-hint">Click the glowing star to begin...</p>
+        </div>
+        <button id="reset-stars-btn" class="stars-btn">Reset Constellation ✨</button>
+    </section>
+
+    <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+    <footer>
+        Made with <span>💙</span> &amp; <span>✨</span> by Olamikun, for the most extraordinary person on her most
+        extraordinary birthday.
+    </footer>
+
+    <!-- Music Toggle -->
+    <button id="music-toggle" aria-label="Toggle ambient music" title="Toggle music">♪</button>
+
+    <!-- Bill Message Popup (Financial Section) -->
+    <div class="bill-popup" id="bill-popup">
+        <h4>A message for you 💌</h4>
+        <p id="bill-popup-text"></p>
+        <button class="bill-popup-close" id="bill-popup-close">Close</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
